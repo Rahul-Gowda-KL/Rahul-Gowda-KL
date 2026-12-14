@@ -6,9 +6,9 @@ Aspiring AI developer
 
  Hey, I'm RGKL 👋
 
-I'm a \*\*B.E. Artificial Intelligence & Machine Learning student\*\* passionate about exploring technology, building practical solutions, and constantly learning something new.
+I'm a B.E. Artificial Intelligence & Machine Learning student passionate about exploring technology, building practical solutions, and constantly learning something new.
 
-I'm particularly interested in \*\*Artificial Intelligence, Machine Learning, Generative AI, LLMs, Agentic AI, Cloud Computing, and AI Automation\*\*. I enjoy experimenting with emerging technologies, working on projects, exploring new ideas, and understanding how things work beyond just writing code.
+I'm particularly interested in Artificial Intelligence, Machine Learning, Generative AI, LLMs, Agentic AI, Cloud Computing, and AI Automation. I enjoy experimenting with emerging technologies, working on projects, exploring new ideas, and understanding how things work beyond just writing code.
 
 🚀 What I'm Exploring
 
