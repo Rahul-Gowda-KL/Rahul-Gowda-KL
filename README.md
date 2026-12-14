@@ -4,45 +4,45 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Aspiring AI developer
 ---------------------
 
-\ Hey, I'm RGKL 👋
+ Hey, I'm RGKL 👋
 
 I'm a \*\*B.E. Artificial Intelligence & Machine Learning student\*\* passionate about exploring technology, building practical solutions, and constantly learning something new.
 
 I'm particularly interested in \*\*Artificial Intelligence, Machine Learning, Generative AI, LLMs, Agentic AI, Cloud Computing, and AI Automation\*\*. I enjoy experimenting with emerging technologies, working on projects, exploring new ideas, and understanding how things work beyond just writing code.
 
-\🚀 What I'm Exploring
+🚀 What I'm Exploring
 
-\- Artificial Intelligence & Machine Learning
+- Artificial Intelligence & Machine Learning
 
-\- Generative AI, LLMs & Agentic AI
+- Generative AI, LLMs & Agentic AI
 
-\- RAG Systems & AI-powered Applications
+- RAG Systems & AI-powered Applications
 
-\- Cloud Computing & AI Automation
+- Cloud Computing & AI Automation
 
-\- Software Development & Problem Solving
+- Software Development & Problem Solving
 
-\ 🛠️ What I Do
+🛠️ What I Do
 
-\- Build projects that combine AI with real-world applications.
+- Build projects that combine AI with real-world applications.
 
-\- Explore new tools, frameworks, and technologies.
+- Explore new tools, frameworks, and technologies.
 
-\- Participate in technical communities, hackathons, and collaborative initiatives.
+- Participate in technical communities, hackathons, and collaborative initiatives.
 
-\- Learn through experimentation, implementation, and continuous improvement.
+- Learn through experimentation, implementation, and continuous improvement.
 
-\🌱 Currently Working On
+🌱 Currently Working On
 
 Strengthening my foundations in AI/ML, exploring Agentic AI, building meaningful projects, and becoming a better problem solver.
 
-\🎯 Beyond Code
+🎯 Beyond Code
 
 I'm interested in technology communities, innovation, research, and eventually building products that create meaningful impact.
 
-\---
+---
 
-\*Not there yet, not giving up either. Just learning, building, experimenting, and figuring things out along the way.\*
+*Not there yet, not giving up either. Just learning, building, experimenting, and figuring things out along the way.\*
 
 * 🌍  I'm based in India
 * ✉️  You can contact me at [rahulgowdakl77@gmail.com](mailto:rahulgowdakl77@gmail.com)
