@@ -4,13 +4,13 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Aspiring AI developer
 ---------------------
 
-\# Hey, I'm RGKL 👋
+\ Hey, I'm RGKL 👋
 
 I'm a \*\*B.E. Artificial Intelligence & Machine Learning student\*\* passionate about exploring technology, building practical solutions, and constantly learning something new.
 
 I'm particularly interested in \*\*Artificial Intelligence, Machine Learning, Generative AI, LLMs, Agentic AI, Cloud Computing, and AI Automation\*\*. I enjoy experimenting with emerging technologies, working on projects, exploring new ideas, and understanding how things work beyond just writing code.
 
-\### 🚀 What I'm Exploring
+\🚀 What I'm Exploring
 
 \- Artificial Intelligence & Machine Learning
 
@@ -22,7 +22,7 @@ I'm particularly interested in \*\*Artificial Intelligence, Machine Learning, Ge
 
 \- Software Development & Problem Solving
 
-\### 🛠️ What I Do
+\ 🛠️ What I Do
 
 \- Build projects that combine AI with real-world applications.
 
@@ -32,11 +32,11 @@ I'm particularly interested in \*\*Artificial Intelligence, Machine Learning, Ge
 
 \- Learn through experimentation, implementation, and continuous improvement.
 
-\### 🌱 Currently Working On
+\🌱 Currently Working On
 
 Strengthening my foundations in AI/ML, exploring Agentic AI, building meaningful projects, and becoming a better problem solver.
 
-\### 🎯 Beyond Code
+\🎯 Beyond Code
 
 I'm interested in technology communities, innovation, research, and eventually building products that create meaningful impact.
 
